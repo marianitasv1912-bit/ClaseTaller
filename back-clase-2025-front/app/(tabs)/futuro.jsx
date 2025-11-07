@@ -11,7 +11,7 @@ function Futuro(){
     }, []);
 
     function traerMensajes(){
-        axios.get("https:// 192.168.1.10:5000/recibir")
+        axios.get("https://backproject-p5pd.onrender.com/recibir")
         .then(function(res){
             if(res.data.status){
                 setMensajeLocal(res.data.datos.mensaje);
