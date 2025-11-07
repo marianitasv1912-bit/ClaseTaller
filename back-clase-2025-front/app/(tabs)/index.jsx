@@ -16,7 +16,7 @@ function enviarMensaje() {
     mensaje: mensajelocal
   }
 
-  axios.post("https:// 192.168.1.10:5000/subir", Mensaje)
+  axios.post("https://backproject-p5pd.onrender.com/subir", Mensaje)
   .then(function(res){
     alert("El mensaje se envió");
     setTimeout(function(){
